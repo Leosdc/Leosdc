@@ -32,6 +32,8 @@ Currently focused on multi-agent architectures, orchestration with AI, and the i
 | [O Mundo da Alice](https://leosdc.github.io/mundo-da-alice/) | Personal organizer for books, series, and films |
 | [Exploreio](https://github.com/Leosdc/exploreio/) | A CLI/terminal-based file manager inspired by Yazi, designed not only for navigating folders but also for opening and rendering files with high visual quality directly within the prompt—without relying on tools like bat, glow, jq, or external editors |
 | [Termaid](https://github.com/Leosdc/termaid/) | A zero-dependency TypeScript/ESM library and CLI that interprets Mermaid diagrams and renders them in the terminal using a true 2D layout engine |
+| [GameUpdater](https://github.com/Leosdc/GameUpdater) | Native Windows 11 (WPF Fluent) & cross-platform CLI game update checker and updater for Steam, Battle.net, Black Desert, Epic, Riot, and GOG |
+| [SoundMixer Widget](https://github.com/Leosdc/SoundMixer-Widget) | Native Windows 11 Fluent Volume Mixer desktop widget with per-app audio control, output device switcher, and real-time peak meters |
 
 ---
 
