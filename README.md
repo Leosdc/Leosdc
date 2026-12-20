@@ -34,6 +34,7 @@ Currently focused on multi-agent architectures, orchestration with AI, and the i
 | [Termaid](https://github.com/Leosdc/termaid/) | A zero-dependency TypeScript/ESM library and CLI that interprets Mermaid diagrams and renders them in the terminal using a true 2D layout engine |
 | [GameUpdater](https://github.com/Leosdc/GameUpdater) | Native Windows 11 (WPF Fluent) & cross-platform CLI game update checker and updater for Steam, Battle.net, Black Desert, Epic, Riot, and GOG |
 | [SoundMixer Widget](https://github.com/Leosdc/SoundMixer-Widget) | Native Windows 11 Fluent Volume Mixer desktop widget with per-app audio control, output device switcher, and real-time peak meters |
+| [PromptBox Studio](https://promptbox-studio.com.br/) | PromptBox was created to put an end to guesswork: you plug in your own API keys, pit 2, 5, or 10 models against each other live in the Arena, chain agents together in a Workflow, or import a real-world project into the Multi-Model IDE—complete with diff and "thinking" capabilities—to see instantly which models actually deliver results and which ones are just burning through your tokens. |
 
 ---
 
